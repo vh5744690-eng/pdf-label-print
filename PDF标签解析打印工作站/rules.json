@@ -1,0 +1,38 @@
+{
+  "rules": {
+    "1111": {
+      "key_field": "型号",
+      "regex": "规格:\\s*([A-Za-z0-9\\-+.]+)",
+      "group": 1,
+      "created_at": "2026-09-19 11:11:41"
+    },
+    "箱标": {
+      "key_field": "型号",
+      "regex": "规格:\\s*([A-Za-z0-9\\-+.]+)",
+      "group": 1,
+      "created_at": "2026-09-19 14:07:32"
+    },
+    "湘滨": {
+      "key_field": "g",
+      "keyword": "规格型号：",
+      "mode": "after",
+      "custom_regex": "",
+      "group": 1,
+      "batch_enabled": true,
+      "batch_regex": "\\|XB\\|[^|]+\\|[^|]+\\|(\\d+)\\|",
+      "batch_group": 1,
+      "created_at": "2026-09-19 15:26:59"
+    },
+    "恒标签外箱": {
+      "key_field": "规格:",
+      "keyword": "MPN",
+      "mode": "before_line",
+      "custom_regex": "",
+      "group": 1,
+      "batch_enabled": false,
+      "batch_regex": "",
+      "batch_group": 1,
+      "created_at": "2026-09-19 15:37:35"
+    }
+  }
+}
